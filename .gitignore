@@ -1,0 +1,10 @@
+# Fichiers temporaires de Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Fichiers temporaires Windows
+Thumbs.db
+Desktop.ini
