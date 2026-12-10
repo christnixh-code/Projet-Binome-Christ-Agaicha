@@ -84,6 +84,7 @@
             btnEmprunts.TabIndex = 7;
             btnEmprunts.Text = "Emprunts";
             btnEmprunts.UseVisualStyleBackColor = true;
+            btnEmprunts.Click += btnEmprunts_Click;
             // 
             // btnAdhérents
             // 
@@ -97,6 +98,7 @@
             btnAdhérents.TabIndex = 6;
             btnAdhérents.Text = "Adhérents";
             btnAdhérents.UseVisualStyleBackColor = true;
+            btnAdhérents.Click += btnAdherents_Click;
             // 
             // btnLivres
             // 

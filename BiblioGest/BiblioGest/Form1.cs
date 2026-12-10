@@ -10,7 +10,29 @@ namespace BiblioGest
         {
             InitializeComponent();
 
+            try
+            {
+                Connexion.InitialiserSchema();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Impossible d'initialiser les tables : " + ex.Message,
+                    "Erreur de base de données", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+
             VerifierConnexion();
+        }
+
+        private void btnAdherents_Click(object sender, EventArgs e)
+        {
+            using FrmAdherents formAdherents = new FrmAdherents();
+            formAdherents.ShowDialog(this);
+        }
+
+        private void btnEmprunts_Click(object sender, EventArgs e)
+        {
+            using FrmEmprunts formEmprunts = new FrmEmprunts();
+            formEmprunts.ShowDialog(this);
         }
 
         private void VerifierConnexion()
